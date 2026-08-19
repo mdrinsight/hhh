@@ -1,0 +1,6 @@
+{
+  "name": "Marzoft Technologies",
+  "description": "Official website and interactive client conversion portal for Marzoft Technologies, engineering futuristic and high-velocity web experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
